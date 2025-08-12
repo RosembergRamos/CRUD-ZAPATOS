@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Modelo", "Modelo", "{79A93B03-83B2-4EC2-9666-E6F9B94A115B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Vistas", "Vistas", "{DE6C4EA0-B1CD-4908-89A4-A12842144658}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Modelos", "Modelos\Modelos.csproj", "{BCF16B37-45BD-4202-8719-9514C4FFE6B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vistas", "Vistas\Vistas.csproj", "{AA4B2B69-DBB5-4BDB-9317-661698551569}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BCF16B37-45BD-4202-8719-9514C4FFE6B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCF16B37-45BD-4202-8719-9514C4FFE6B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCF16B37-45BD-4202-8719-9514C4FFE6B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCF16B37-45BD-4202-8719-9514C4FFE6B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA4B2B69-DBB5-4BDB-9317-661698551569}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA4B2B69-DBB5-4BDB-9317-661698551569}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA4B2B69-DBB5-4BDB-9317-661698551569}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA4B2B69-DBB5-4BDB-9317-661698551569}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BCF16B37-45BD-4202-8719-9514C4FFE6B1} = {79A93B03-83B2-4EC2-9666-E6F9B94A115B}
+		{AA4B2B69-DBB5-4BDB-9317-661698551569} = {DE6C4EA0-B1CD-4908-89A4-A12842144658}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {217763E1-5D20-4D1F-AFDA-CFBC7B78FA75}
+	EndGlobalSection
+EndGlobal

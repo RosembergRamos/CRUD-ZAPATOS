@@ -1,0 +1,18 @@
+C:\Users\Estudiante\Desktop\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.csproj.AssemblyReference.cache
+C:\Users\Estudiante\Desktop\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Desktop\Sistema de inventario de Zapatos\Modelos\bin\Debug\Modelos.dll
+C:\Users\Estudiante\Desktop\Sistema de inventario de Zapatos\Modelos\bin\Debug\Modelos.pdb
+C:\Users\Estudiante\Desktop\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.dll
+C:\Users\Estudiante\Desktop\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.pdb
+C:\Users\Estudiante\Desktop\Nueva carpeta\Sistema de inventario de Zapatos\Modelos\bin\Debug\Modelos.dll
+C:\Users\Estudiante\Desktop\Nueva carpeta\Sistema de inventario de Zapatos\Modelos\bin\Debug\Modelos.pdb
+C:\Users\Estudiante\Desktop\Nueva carpeta\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.csproj.AssemblyReference.cache
+C:\Users\Estudiante\Desktop\Nueva carpeta\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Desktop\Nueva carpeta\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.dll
+C:\Users\Estudiante\Desktop\Nueva carpeta\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.pdb
+C:\Users\Estudiante\Desktop\SASA\Sistema de inventario de Zapatos\Modelos\bin\Debug\Modelos.dll
+C:\Users\Estudiante\Desktop\SASA\Sistema de inventario de Zapatos\Modelos\bin\Debug\Modelos.pdb
+C:\Users\Estudiante\Desktop\SASA\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.csproj.AssemblyReference.cache
+C:\Users\Estudiante\Desktop\SASA\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Desktop\SASA\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.dll
+C:\Users\Estudiante\Desktop\SASA\Sistema de inventario de Zapatos\Modelos\obj\Debug\Modelos.pdb
